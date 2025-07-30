@@ -1,0 +1,23 @@
+
+
+.blog{
+     border:20px solid greenyellow;
+     width:20%;
+     height:200px;
+     
+     margin:20px;
+     padding:70px;
+    color:aqua;
+   display:inline-block;
+}
+.hoo{
+    border:5px solid  red;
+
+    color:black;
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align:justify;
+}
